@@ -9,6 +9,29 @@ The reader is a beginner with limited technical experience. They are nervous
 about breaking things. The site's job is to remove choices, remove fear, and
 deliver a working result fast to build confidence.
 
+## How to Contribute
+
+- **Found a mistake?** An unclear step, a stale link, or a command that no
+  longer matches its upstream docs: [open an issue](https://github.com/Backroads4Me/my-first-homelab/issues),
+  or send a pull request if the fix is small.
+- **Disagree with a choice?** Open an issue and make the case. The path is
+  opinionated, but its decisions are open to discussion. The
+  [Why This Path](https://myfirsthomelab.com/reference/why-this-path/) page
+  explains the current reasoning. Suggestions that make the one path simpler,
+  clearer, or more reliable are welcome. Suggestions that add a second way to
+  do a step, or widen the scope, usually are not.
+- **Want to add something?** Open an issue to discuss it before writing it.
+  See Scope Boundaries below.
+
+Before opening a pull request:
+
+1. Read the Writing Rules and Technical Conventions below. They govern what
+   goes on the pages, not what can be discussed.
+2. Run `npm install`, then `npm run dev` to preview your change locally.
+3. Run `npm test` (type check and full build) and make sure it passes.
+4. Write each paragraph of a guide page on a single line. The repository's `.markdownlint.jsonc`
+   holds the lint settings, which a markdownlint editor extension picks up.
+
 ## The One Path
 
 The site teaches exactly one opinionated path:
@@ -27,8 +50,8 @@ The site teaches exactly one opinionated path:
    (`remote-access`). Point readers to Tailscale's own install guides for
    the computer and phone apps instead of re-writing them.
 10. **Perform a rollback**: delete the dashboard, roll back the snapshot,
-    clone the LXC. Proving recovery works is the emotional core of
-    the site.
+    clone the LXC. Proving that a mistake is cheap to undo is the
+    emotional core of the site.
 
 ### The LXC decision
 
