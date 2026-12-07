@@ -47,4 +47,4 @@ Replies mean the address is right.
 
 Then return to your router's admin page and create a DHCP reservation for the LXC named `docker`. This keeps its address from changing. The LXC's MAC address is on its **Network** page in Proxmox if the reservation asks for one.
 
-That is the second DHCP reservation, one for each machine: Proxmox keeps `PROXMOX-IP` and the LXC keeps `LXC-IP`.
+That is the second address reserved in your router, one for each machine: Proxmox keeps `PROXMOX-IP` and the LXC keeps `LXC-IP`.

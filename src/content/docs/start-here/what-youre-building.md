@@ -51,6 +51,6 @@ Ten short tasks take you from a blank machine to a working lab:
 - An old desktop or laptop with a 64-bit processor and a wired network connection.
 - 8 GB of RAM or more
 - A 64 GB drive or larger that can be erased
-- A USB stick of 2 GB or larger that can be erased
+- A USB stick of 4 GB or larger that can be erased
 - Your everyday Windows, macOS, or Linux computer
 - A weekend to work through it at your own pace

@@ -45,7 +45,7 @@ ping PROXMOX-IP
 
 Replies mean the address is right. Windows stops after four on its own, and macOS and Linux keep going until you press Ctrl+C. No replies means the address is mistyped or the two machines are not on the same network, so re-read the console before you reserve anything.
 
-Proxmox keeps that address until you tell the router otherwise, so open your router's admin page and create a DHCP reservation for it, and the router will not hand it to another device. The router's client list shows the Proxmox device and its MAC address if the reservation asks for one.
+The installer saves that address statically on Proxmox. Open your router's admin page and reserve the same address for the Proxmox device, so the router will not hand it to another device on your network. The router's client list shows the device and its MAC address if the reservation asks for one.
 
 ## Log in and update
 
