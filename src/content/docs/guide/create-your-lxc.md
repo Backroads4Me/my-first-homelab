@@ -31,7 +31,7 @@ Copy the single output line. Then complete the **Create CT** wizard in Proxmox:
 6. **Memory:** set **Memory** to `4096` MiB and **Swap** to `512` MiB.
 7. **Network:** keep bridge `vmbr0`, choose **DHCP** for IPv4, and set IPv6 to **Static** with its fields left empty.
 8. **DNS:** keep **Use host settings**.
-9. Confirm the settings and create the LXC.
+9. Confirm the settings, leave **Start after created** unchecked, and choose **Finish**.
 
 Select the new LXC, open **Options <span class="ui-arrow" role="img" aria-label="then"></span> Features**, choose **Edit**, enable **keyctl**, and save. Docker needs keyctl in an unprivileged LXC. Nesting is already on from the wizard.
 

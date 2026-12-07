@@ -18,22 +18,22 @@ This task turns the old PC into a Proxmox server you can manage from a browser.
 
 ## Install Proxmox
 
-Before you boot, connect the server (your old computer) to your router with an Ethernet cable. The installer has no Wi-Fi option, and the update steps below need internet.
+Before you boot, connect a monitor, keyboard, and Ethernet cable to the server (your old computer), with the Ethernet cable plugged into your router. The installer has no Wi-Fi option, and the update steps below need internet.
 
 Boot the server from the USB stick and choose **Install Proxmox VE (Graphical)**. Follow the installer:
 
-1. Accept the license and select the drive to erase.
+1. Accept the license, select the drive to erase, and leave the filesystem options at the default (`ext4`).
 2. Set your country, time zone, and keyboard layout.
 3. Set a strong root password and enter your email address.
 4. On **Management Network Configuration**, select the wired network interface. The installer fills in the network values supplied by your router. Leave those values in place and enter:
    - **Hostname:** `pve.home.arpa`. Proxmox uses the part before the first dot as the server's own name, so it appears in the web interface as **pve**.
-5. Review the summary, install, remove the USB stick, and reboot.
+5. Review the summary, install, and remove the USB stick when prompted as the server reboots.
 
 :::caution[USB does not boot]
 Open the PC's BIOS or boot menu with `F2`, `F12`, or `Del`, enable USB boot, then try again.
 :::
 
-The physical server's console shows its management address after it starts. Write the address down; the guide calls it `PROXMOX-IP`.
+The physical server's console shows its management web address after it starts, such as `https://192.168.1.50:8006/`. Write down just the IP address part (for example `192.168.1.50`, without `https://` or `:8006`); the guide calls it `PROXMOX-IP`.
 
 ## Reserve the address in your router
 
