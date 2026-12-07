@@ -41,3 +41,7 @@ I am probably unusual among homelab enthusiasts because I do not host a music or
 </figure>
 
 None of that is where you need to start. Everything in this guide runs on the kind of computer you may already have sitting in a closet.
+
+## Keeping it current
+
+This guide is open source under a Creative Commons license and maintained on GitHub. If a step drifts from upstream software or a label changes in Proxmox, Docker, or any of the apps, anyone can [open an issue](https://github.com/Backroads4Me/my-first-homelab/issues) or submit a pull request using the [contributing guide](https://github.com/Backroads4Me/my-first-homelab/blob/main/CONTRIBUTING.md).

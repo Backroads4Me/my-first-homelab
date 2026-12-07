@@ -33,3 +33,7 @@ many apps on Proxmox with one command each. I suggest waiting before using any
 of them. Each script runs with full control of your Proxmox server, so use them
 once you can read one and judge what it does. They also skip the steps where
 you learn how the pieces fit together.
+
+## Help keep this guide current
+
+If a command, port, or button label did not match your screen, [open an issue](https://github.com/Backroads4Me/my-first-homelab/issues) or use the **Edit page** link below to fix it for the next reader. The [contributing guide](https://github.com/Backroads4Me/my-first-homelab/blob/main/CONTRIBUTING.md) covers the writing rules, and ideas for follow-up tasks after this path are welcome there too.

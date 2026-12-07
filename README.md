@@ -18,8 +18,9 @@ starting over.
 ## Feedback
 
 Spotted an unclear step, stale link, or command that no longer matches its
-upstream documentation? [Open an issue](https://github.com/Backroads4Me/my-first-homelab/issues).
-Pull requests are welcome too.
+upstream documentation? [Open an issue](https://github.com/Backroads4Me/my-first-homelab/issues)
+or send a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the writing
+rules, scope boundaries, and how to preview changes locally.
 
 ## Support
 

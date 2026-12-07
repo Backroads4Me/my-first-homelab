@@ -11,9 +11,17 @@ deliver a working result fast to build confidence.
 
 ## How to Contribute
 
-- **Found a mistake?** An unclear step, a stale link, or a command that no
-  longer matches its upstream docs: [open an issue](https://github.com/Backroads4Me/my-first-homelab/issues),
-  or send a pull request if the fix is small.
+This guide is community-maintained and meant to stay accurate as Proxmox,
+Debian, Docker, and the featured apps evolve. Contributions that keep the
+path working and easy to follow are always welcome:
+
+- **Found a mistake or something out of date?** An unclear step, a changed
+  UI label, a stale link, or a command that no longer matches its upstream
+  docs: [open an issue](https://github.com/Backroads4Me/my-first-homelab/issues),
+  or send a pull request directly.
+- **Verified a step on current releases?** Pull requests that confirm or
+  update exact UI labels, image tags, and commands against fresh installs help
+  keep the guide trustworthy.
 - **Disagree with a choice?** Open an issue and make the case. The path is
   opinionated, but its decisions are open to discussion. The
   [Why This Path](https://myfirsthomelab.com/reference/why-this-path/) page
@@ -80,9 +88,9 @@ guide changes, update that page too.
    the text.
 4. **Short.** Pages stay under ~150 lines of markdown. If it grows past
    that, try to cut; do not split into more pages.
-5. **Single-author voice.** Neutral second-person instructions ("you",
-   "this guide"). "I" sparingly for personal asides. NEVER "we/we're/our";
-   the site has one author.
+5. **Consistent voice.** Write in neutral second-person instructions ("you",
+   "this guide") so pages from different contributors read as one cohesive
+   guide. Avoid conversational filler like "let's" or "we're going to".
 6. **UI over shell** wherever the Proxmox web interface can do the job
    (updates, repositories, snapshots, clones). The shell appears only inside
    the VS Code integrated terminal, which the guide sets up early.

@@ -1,0 +1,23 @@
+name: Phase 2 addition idea
+description: Propose a follow-up task or app that picks up after the 10-step path ends.
+title: "[Phase 2]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This guide keeps one opinionated path for the first ten tasks. Additions that pick up **after** step 10 are welcome — see [CONTRIBUTING.md](https://github.com/Backroads4Me/my-first-homelab/blob/main/CONTRIBUTING.md) for the scope boundaries and writing rules.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What does this addition build?
+      description: Summarize the goal and how it fits after Perform a Rollback.
+    validations:
+      required: true
+  - type: textarea
+    id: upstream
+    attributes:
+      label: Official documentation links
+      description: Link to the upstream docs that back up the setup.
+    validations:
+      required: true

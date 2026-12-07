@@ -96,6 +96,9 @@ export default defineConfig({
           replacesTitle: false,
         },
         lastUpdated: false,
+        editLink: {
+          baseUrl: "https://github.com/Backroads4Me/my-first-homelab/edit/main/",
+        },
         social: [
           {
             icon: "github",

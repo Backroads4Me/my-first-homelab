@@ -1,0 +1,26 @@
+name: Outdated or broken step
+description: Report a command, port, link, or UI label that does not match what you saw.
+title: "[Step]: "
+labels: ["bug", "help wanted"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Guide page
+      description: Which page were you following? (e.g., 3. Create Your LXC)
+      placeholder: 9. Connect Remotely
+    validations:
+      required: true
+  - type: textarea
+    id: mismatch
+    attributes:
+      label: What happened vs. what the guide says
+      description: Paste the exact error message, wrong label, or step that did not work.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions (if known)
+      description: Proxmox VE version, browser, OS on your everyday computer, or app version.
+      placeholder: Proxmox VE 9.3, Chrome on Windows 11

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing Guide & Scope Rules
+    url: https://github.com/Backroads4Me/my-first-homelab/blob/main/CONTRIBUTING.md
+    about: Read the writing rules and what is in scope before proposing changes.
+  - name: Why This Path?
+    url: https://myfirsthomelab.com/reference/why-this-path/
+    about: Understand the trade-offs behind the current stack and choices.
