@@ -27,12 +27,6 @@ export default defineConfig({
   site: "https://myfirsthomelab.com",
   output: "static",
 
-  // Astro 7 changed the compressHTML default from true to "jsx", which strips
-  // whitespace between inline elements under JSX rules instead of HTML rules
-  // (Astro v7 upgrade guide, "Whitespace handling"). Keep HTML-aware
-  // compression so inline spacing matches what Astro 6 published.
-  compressHTML: true,
-
   markdown: {
     processor: unified({
       rehypePlugins: [
