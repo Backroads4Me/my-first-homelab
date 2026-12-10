@@ -32,5 +32,4 @@ pnpm-debug.log*
 # local agent/planning files
 TODO.md
 dev-notes/
-.paseo/
 .claude/
