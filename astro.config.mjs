@@ -114,7 +114,7 @@ export default defineConfig({
     }),
   ],
 
-  // Fail instead of moving to the next port, so a Paseo proxy never points at a stale port.
+  // Fail instead of moving to the next port, so the dev server URL stays fixed.
   vite: {
     // Vite 8 minifies CSS with lightningcss, which rejects a malformed
     // selector inside @six-tech/starlight-theme-six/src/styles/base.css
