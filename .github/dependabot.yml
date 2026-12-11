@@ -1,0 +1,21 @@
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+        # A minor release of a 0.x package can break, so each of these gets
+        # its own pull request instead of joining the group.
+        exclude-patterns:
+          - "@astrojs/starlight"
+          - "sharp"
+          - "@astrojs/check"
+    ignore:
+      # @types/node tracks the Node major the project runs, not the newest.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
