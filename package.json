@@ -32,7 +32,7 @@
 		"@types/node": "^22.20.8",
 		"@unocss/astro": "^66.14.0",
 		"@unocss/preset-icons": "^66.14.0",
-		"typescript": "^5.9.3",
+		"typescript": "^7.1.2",
 		"unocss": "^66.14.0",
 		"wrangler": "^4.176.0"
 	},
