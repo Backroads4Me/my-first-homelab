@@ -45,6 +45,11 @@
 	"overrides": {
 		"@astrojs/astro2tsx": {
 			"@emnapi/runtime": "1.11.3"
+		},
+		"css-what": "^8.1.0",
+		"css-select": "^7.0.0",
+		"starlight-plugin-icons": {
+			"glob": "^14.0.3"
 		}
 	}
 }
